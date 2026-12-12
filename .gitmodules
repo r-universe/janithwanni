@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "kultarr"]
+	path = kultarr
+	url = https://github.com/janithwanni/kultarr
 [submodule "kumquat"]
 	path = kumquat
 	url = https://github.com/janithwanni/kumquat
